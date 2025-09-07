@@ -1,0 +1,63 @@
+# =============================================================================
+# PYTHON TEST AUTOMATION FRAMEWORK DEPENDENCIES
+# =============================================================================
+# Core testing framework
+pytest>=7.4.0
+pytest-html>=3.2.0
+pytest-xdist>=3.3.0
+pytest-rerunfailures>=12.0
+pytest-cov>=4.1.0
+
+# Environment and configuration management
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# HTTP client for API testing (when needed)
+# requests>=2.31.0
+# httpx>=0.24.0
+
+# Data handling and utilities
+jsonschema>=4.19.0
+pyyaml>=6.0.1
+faker>=19.0.0
+
+# Reporting and visualization
+allure-pytest>=2.13.0
+pytest-json-report>=1.5.0
+
+# Test data management
+factory-boy>=3.3.0
+
+# =============================================================================
+# PLAYWRIGHT INTEGRATION (TO BE ADDED LATER)
+# =============================================================================
+# TODO: Uncomment and install when ready to add Playwright
+# playwright>=1.40.0
+# pytest-playwright>=0.4.0
+
+# =============================================================================
+# OPTIONAL DEPENDENCIES (Uncomment as needed)
+# =============================================================================
+# Database testing
+# pytest-django>=4.5.0
+# pytest-flask>=1.2.0
+
+# Performance testing
+# locust>=2.15.0
+
+# Security testing
+# bandit>=1.7.0
+# safety>=2.3.0
+
+# Code quality
+# black>=23.0.0
+# flake8>=6.0.0
+# isort>=5.12.0
+# mypy>=1.5.0
+
+# =============================================================================
+# DEVELOPMENT DEPENDENCIES (Optional)
+# =============================================================================
+# pre-commit>=3.3.0
+# tox>=4.6.0
